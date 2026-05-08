@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聚力铁氟龙智能科技 - 公司位置</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a237e, #3949ab);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-bottom: 5px solid #ff9800;
+        }
+        
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .page-title {
+            font-size: 1.8rem;
+            margin: 30px 0;
+            color: #1a237e;
+            text-align: center;
+        }
+        
+        .location-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .address-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .address-section {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .address-box {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #2196f3;
+        }
+        
+        .address-box h3 {
+            color: #1a237e;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .address-detail {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .map-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .map-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .map-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .map-btn.baidu {
+            background: linear-gradient(135deg, #2932e1, #1a237e);
+        }
+        
+        .map-btn.amap {
+            background: linear-gradient(135deg, #0091ea, #0066cc);
+        }
+        
+        .map-btn.google {
+            background: linear-gradient(135deg, #4285f4, #0d47a1);
+        }
+        
+        .icon-large {
+            font-size: 2rem;
+        }
+        
+        .contact-info {
+            background: linear-gradient(135deg, #fff3e0, #ffcc80);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border-left: 5px solid #ff9800;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .contact-icon {
+            font-size: 1.8rem;
+            color: #1a237e;
+        }
+        
+        .navigation-guide {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border-left: 5px solid #9c27b0;
+        }
+        
+        .guide-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .guide-list li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #ddd;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .guide-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .back-btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #1a237e;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .back-btn:hover {
+            background: #3949ab;
+            transform: translateY(-2px);
+        }
+        
+        footer {
+            background: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">聚力铁氟龙智能科技（佛山）有限公司</div>
+            <p>专业铁氟龙喷涂解决方案 - 精准定位，便捷导航</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="page-title">📍 公司位置与导航</h1>
+        
+        <div class="location-card">
+            <div class="address-section">
+                <div class="address-box">
+                    <h3><span class="icon-large">🏢</span> 注册地址</h3>
+                    <div class="address-detail">
+                        <strong>广东省佛山市顺德区勒流江义大道东五路10号</strong>
+                    </div>
+                    <p>邮编：528322</p>
+                </div>
+                
+                <div class="address-box">
+                    <h3><span class="icon-large">🏭</span> 生产地址</h3>
+                    <div class="address-detail">
+                        <strong>广东省佛山市顺德区勒流江义工业区</strong>
+                    </div>
+                    <p>（同一工业园区内）</p>
+                </div>
+            </div>
+            
+            <h3 style="color: #1a237e; margin: 30px 0 20px 0;">🗺️ 地图导航</h3>
+            <div class="map-links">
+                <a href="https://uri.amap.com/marker?position=113.083,22.928&name=聚力铁氟龙智能科技&src=mypage&callnative=1" 
+                   target="_blank" class="map-btn amap">
+                    <span style="font-size: 1.5rem;">🗺️</span>
+                    <span>高德地图导航</span>
+                </a>
+                
+                <a href="https://map.baidu.com/search/广东省佛山市顺德区勒流江义大道东五路10号/?querytype=s&wd=广东省佛山市顺德区勒流江义大道东五路10号&c=257&provider=pc-aladin&pn=0&device_ratio=2&da_src=shareurl" 
+                   target="_blank" class="map-btn baidu">
+                    <span style="font-size: 1.5rem;">🗺️</span>
+                    <span>百度地图导航</span>
+                </a>
+                
+                <a href="https://www.google.com/maps/search/?api=1&query=广东省佛山市顺德区勒流江义大道东五路10号" 
+                   target="_blank" class="map-btn google">
+                    <span style="font-size: 1.5rem;">🌍</span>
+                    <span>Google地图</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="contact-info">
+            <h3 style="color: #1a237e; margin-bottom: 20px;">📞 联系方式</h3>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <div style="font-weight: bold;">业务电话</div>
+                        <div style="font-size: 1.2rem;">13825590082</div>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">👨‍💼</span>
+                    <div>
+                        <div style="font-weight: bold;">董事长</div>
+                        <div>魏亚炎</div>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <div>
+                        <div style="font-weight: bold;">电子邮箱</div>
+                        <div>562572289@qq.com</div>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">🏢</span>
+                    <div>
+                        <div style="font-weight: bold;">公司类型</div>
+                        <div>铁氟龙喷涂技术企业</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="navigation-guide">
+            <h3 style="color: #1a237e; margin-bottom: 15px;">🚗 交通指引</h3>
+            <ul class="guide-list">
+                <li>🚗 <strong>自驾导航</strong>：直接搜索"勒流江义大道东五路10号"</li>
+                <li>🚌 <strong>公共交通</strong>：乘坐佛山公交到"勒流江义站"下车</li>
+                <li>🚄 <strong>高铁到达</strong>：广州南站 → 佛山地铁2号线 → 公交接驳</li>
+                <li>✈️ <strong>飞机到达</strong>：广州白云机场 → 机场大巴到佛山 → 出租车</li>
+                <li>📍 <strong>地标参考</strong>：位于江义工业区内，靠近江义大道主干道</li>
+            </ul>
+        </div>
+        
+        <div style="text-align: center;">
+            <a href="聚力铁氟龙公司简介.html" class="back-btn">← 返回公司主页</a>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>© 2026 聚力铁氟龙智能科技（佛山）有限公司 版权所有</p>
+            <p>传承自1997年科宝金属制品有限公司，二十余年专业铁氟龙喷涂经验</p>
+        </div>
+    </footer>
+    
+    <script>
+        // 自动检测并推荐地图
+        document.addEventListener('DOMContentLoaded', function() {
+            const isInChina = navigator.language === 'zh-CN' || 
+                             navigator.languages.includes('zh-CN') ||
+                             /zh/i.test(navigator.language);
+            
+            if (isInChina) {
+                console.log('检测到中国用户，推荐使用高德/百度地图');
+            }
+            
+            // 为地图按钮添加点击统计
+            document.querySelectorAll('.map-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const mapType = this.classList.contains('baidu') ? '百度地图' :
+                                   this.classList.contains('amap') ? '高德地图' : 'Google地图';
+                    console.log(`用户点击了${mapType}导航`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

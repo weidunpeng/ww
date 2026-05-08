@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聚力铁氟龙智能科技（佛山）有限公司 - 专业铁氟龙喷涂解决方案</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            background-image: url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-blend-mode: overlay;
+            background-color: rgba(245, 245, 245, 0.9);
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(26, 35, 126, 0.1) 0%, rgba(57, 73, 171, 0.1) 100%);
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(rgba(26, 35, 126, 0.9), rgba(40, 53, 147, 0.9)), 
+                        url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            border-bottom: 5px solid #ff9800;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 20%, rgba(255, 152, 0, 0.2) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-top: 20px;
+            max-width: 800px;
+        }
+        
+        .chairman-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin: 15px 0;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .chairman-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 152, 0, 0.5);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .chairman-photo:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        }
+        
+        .chairman-info {
+            text-align: left;
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .chairman-name {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 5px;
+        }
+        
+        .chairman-title {
+            font-size: 1.1rem;
+            color: #ffcc80;
+            margin-bottom: 8px;
+        }
+        
+        .chairman-quote {
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.95rem;
+            border-left: 3px solid #ff9800;
+            padding-left: 10px;
+            margin-top: 8px;
+        }
+        
+        nav {
+            background-color: #3949ab;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        nav li {
+            margin: 0 20px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 10px 15px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #5c6bc0;
+        }
+        
+        section {
+            background: white;
+            margin: 30px 0;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            color: #1a237e;
+            border-left: 5px solid #ff9800;
+            padding-left: 15px;
+            margin-bottom: 25px;
+            font-size: 2rem;
+        }
+        
+        h3 {
+            color: #3949ab;
+            margin: 20px 0 15px;
+            font-size: 1.5rem;
+        }
+        
+        .company-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .info-card {
+            background: linear-gradient(135deg, rgba(248, 249, 250, 0.9), rgba(233, 236, 239, 0.9));
+            padding: 30px;
+            border-radius: 12px;
+            border-left: 5px solid #3949ab;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .info-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.3) 50%, transparent 70%);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .info-card:hover::before {
+            transform: translateX(100%);
+        }
+        
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 40px auto;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #3949ab;
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            margin: 40px 0;
+            position: relative;
+            width: 50%;
+            padding: 20px;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-content {
+            background: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.98));
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            border: 1px solid rgba(224, 224, 224, 0.5);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(to bottom, #ff9800, #ff5722);
+        }
+        
+        .timeline-year {
+            font-weight: bold;
+            color: #ff9800;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .application-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .application-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .application-image {
+            height: 200px;
+            background: linear-gradient(rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9)), 
+                        var(--application-bg);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .application-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at center, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+        }
+        
+        .application-card:nth-child(1) .application-image {
+            --application-bg: url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+        }
+        
+        .application-card:nth-child(2) .application-image {
+            --application-bg: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+        }
+        
+        .application-card:nth-child(3) .application-image {
+            --application-bg: url('https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+        }
+        
+        .application-card:nth-child(4) .application-image {
+            --application-bg: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+        }
+        
+        .application-card:nth-child(5) .application-image {
+            --application-bg: url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+        }
+        
+        .application-card:nth-child(6) .application-image {
+            --application-bg: url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .visitor-form {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+        
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        footer {
+            background: linear-gradient(rgba(26, 35, 126, 0.95), rgba(13, 19, 83, 0.95)), 
+                        url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 60px 0;
+            margin-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 70% 30%, rgba(255, 152, 0, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .social-links {
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            padding: 10px 15px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .social-links a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .location-link {
+            font-size: 1.3rem;
+            padding: 12px 20px !important;
+            background: linear-gradient(135deg, #ff9800, #ff5722) !important;
+        }
+        
+        .location-link:hover {
+            background: linear-gradient(135deg, #ff5722, #f4511e) !important;
+        }
+        
+        .location-icon {
+            font-size: 1.8rem;
+            margin-right: 8px;
+        }
+        
+        .location-text {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        
+        .copyright {
+            margin-top: 20px;
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            section {
+                padding: 20px;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 5px 0;
+            }
+            
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 70px;
+            }
+            
+            .company-info {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .highlight {
+            color: #ff9800;
+            font-weight: bold;
+        }
+        
+        .achievement {
+            background: linear-gradient(135deg, rgba(227, 242, 253, 0.9), rgba(187, 222, 251, 0.9)), 
+                        url('https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border-left: 5px solid #2196f3;
+            box-shadow: 0 5px 20px rgba(33, 150, 243, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .achievement::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(255, 255, 255, 0.1) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.1) 50%, rgba(255, 255, 255, 0.1) 75%, transparent 75%);
+            background-size: 50px 50px;
+            animation: shine 3s linear infinite;
+            opacity: 0.3;
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-50px); }
+            100% { transform: translateX(50px); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">聚力铁氟龙智能科技</div>
+            <div class="tagline">专业铁氟龙喷涂解决方案 - 二十余年行业经验</div>
+            <div class="contact-info">
+                <!-- 董事长信息部分 -->
+                <div class="chairman-section">
+                    <div>
+                        <img src="file:///C:/Users/85073/Desktop/weiyayan.jpg.jpg" 
+                             alt="董事长魏亚炎" 
+                             class="chairman-photo"
+                             onerror="this.onerror=null; this.src='images/chairman/weiyayan.jpg'; this.onerror=function(){this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNTgiIGZpbGw9IiMxYTIzN2UiLz48cGF0aCBkPSJNNjAgMzVjMTMuODA3IDAgMjUgMTEuMTk3IDI1IDI1cy0xMS4xOTMgMjUtMjUgMjUtMjUtMTEuMTkzLTI1LTI1IDExLjE5My0yNSAyNS0yNXoiIGZpbGw9IiNmZmNjODAiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSIyMCIgZmlsbD0iI2ZmOTgwMCIvPjxwYXRoIGQ9Ik00NSA0NWgxMHYxMGgtMTB6bTIwIDBoMTB2MTBoLTEwek00NSA3NWgxMHYxMGgtMTB6bTIwIDBoMTB2MTBoLTEweiIgZmlsbD0iI2ZmZmZmZiIvPjwvc3ZnPg==';}">
+                    </div>
+                    <div class="chairman-info">
+                        <div class="chairman-name">魏亚炎</div>
+                        <div class="chairman-title">董事长 / 创始人</div>
+                        <div style="display: flex; align-items: center; gap: 10px; margin: 8px 0;">
+                            <span style="font-size: 1.2rem;">📞</span>
+                            <span style="font-weight: bold;">13825590082</span>
+                        </div>
+                        <div class="chairman-quote">
+                            "以客户满意为导向，以精湛技术为根本，打造表面处理行业标杆"
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 公司地址部分 -->
+                <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 15px; padding: 12px; background: rgba(255, 255, 255, 0.15); border-radius: 8px;">
+                    <span style="font-size: 2rem; color: #ff9800;">📍</span>
+                    <div style="text-align: left;">
+                        <div style="font-weight: bold; font-size: 1.1rem;">公司地址</div>
+                        <div>
+                            广东省佛山市顺德区勒流江义大道东五路10号
+                            <br>
+                            <a href="company_location.html" target="_blank" style="color: #4fc3f7; text-decoration: none; font-size: 0.9rem; margin-top: 5px; display: inline-block;">
+                                🗺️ 查看详细地图和导航
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#about">公司简介</a></li>
+                <li><a href="#history">发展历程</a></li>
+                <li><a href="#products">运用领域</a></li>
+                <li><a href="#services">服务范围</a></li>
+                <li><a href="#contact">访客登记</a></li>
+                <li><a href="#" id="themeToggle">🎨 切换主题</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div id="themeSelector" style="display: none; position: fixed; top: 80px; right: 20px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 5px 25px rgba(0,0,0,0.2); z-index: 1000; width: 300px;">
+        <h3 style="margin-top: 0; color: #1a237e;">选择背景主题</h3>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 15px 0;">
+            <button class="theme-btn" data-theme="industrial" style="background: linear-gradient(135deg, #2c3e50, #4a6572); color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+                工业风格
+            </button>
+            <button class="theme-btn" data-theme="tech" style="background: linear-gradient(135deg, #0d47a1, #1976d2); color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+                科技蓝调
+            </button>
+            <button class="theme-btn" data-theme="elegant" style="background: linear-gradient(135deg, #6a1b9a, #8e24aa); color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+                优雅紫韵
+            </button>
+            <button class="theme-btn" data-theme="nature" style="background: linear-gradient(135deg, #1b5e20, #388e3c); color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+                自然绿意
+            </button>
+            <button class="theme-btn" data-theme="warm" style="background: linear-gradient(135deg, #e65100, #f57c00); color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+                温暖橙光
+            </button>
+            <button class="theme-btn" data-theme="clean" style="background: linear-gradient(135deg, #f5f5f5, #e0e0e0); color: #333; border: none; padding: 10px; border-radius: 5px; cursor: pointer;">
+                简洁白色
+            </button>
+        </div>
+        <button id="closeTheme" style="background: #ff9800; color: white; border: none; padding: 8px 15px; border-radius: 5px; cursor: pointer; width: 100%; margin-top: 10px;">
+            关闭
+        </button>
+    </div>
+
+    <div class="container">
+        <section id="about">
+            <h2>公司简介</h2>
+            
+            <div style="text-align: center; margin-bottom: 30px;">
+                <div style="font-size: 1.2rem; color: #555; max-width: 800px; margin: 0 auto; line-height: 1.8;">
+                    聚力铁氟龙智能科技（佛山）有限公司是一家集研发、生产、销售于一体的现代化表面处理技术企业，专注于铁氟龙（特氟龙）喷涂技术的创新与应用，为客户提供全方位的表面处理解决方案。
+                </div>
+            </div>
+            
+            <div class="company-info">
+                <div class="info-card">
+                    <h3>🏢 公司概况</h3>
+                    <p><strong>成立时间：</strong>2026年5月（传承自1997年）</p>
+                    <p><strong>企业性质：</strong>高新技术企业</p>
+                    <p><strong>注册资本：</strong>1000万元人民币</p>
+                    <p><strong>员工规模：</strong>50+专业技术团队</p>
+                    <p><strong>认证资质：</strong>ISO9001质量管理体系认证</p>
+                </div>
+                <div class="info-card">
+                    <h3>🎯 核心业务</h3>
+                    <p>• 铁氟龙（PTFE）不粘涂层喷涂</p>
+                    <p>• 工业防腐耐磨涂层处理</p>
+                    <p>• 食品级安全涂层解决方案</p>
+                    <p>• 特种功能涂层定制开发</p>
+                    <p>• 表面处理技术咨询与服务</p>
+                </div>
+                <div class="info-card">
+                    <h3>🌟 企业优势</h3>
+                    <p>• 二十余年行业经验积累</p>
+                    <p>• 自主研发的核心技术</p>
+                    <p>• 完善的质量控制体系</p>
+                    <p>• 快速响应的客户服务</p>
+                    <p>• 环保可持续的生产工艺</p>
+                </div>
+            </div>
+            
+            <div class="achievement">
+                <h3>🏆 重要成就与荣誉</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                    <div style="background: rgba(255, 255, 255, 0.9); padding: 20px; border-radius: 8px; border-left: 4px solid #4caf50;">
+                        <h4 style="margin: 0 0 10px 0; color: #1a237e;">🚄 中国中车合作项目</h4>
+                        <p style="margin: 0; color: #555;">2017年8月成功中标中国中车高铁动车零配件表面防腐喷涂项目，成为高铁产业链的重要供应商。</p>
+                    </div>
+                    <div style="background: rgba(255, 255, 255, 0.9); padding: 20px; border-radius: 8px; border-left: 4px solid #2196f3;">
+                        <h4 style="margin: 0 0 10px 0; color: #1a237e;">🏭 行业标杆企业</h4>
+                        <p style="margin: 0; color: #555;">佛山地区最早的专业不粘喷涂企业之一，服务客户超过500家，涵盖家电、汽车、食品等多个行业。</p>
+                    </div>
+                    <div style="background: rgba(255, 255, 255, 0.9); padding: 20px; border-radius: 8px; border-left: 4px solid #ff9800;">
+                        <h4 style="margin: 0 0 10px 0; color: #1a237e;">💡 技术创新成果</h4>
+                        <p style="margin: 0; color: #555;">拥有多项自主研发的涂层技术专利，在耐高温、耐磨、防腐等性能指标上达到行业领先水平。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; padding: 30px; background: linear-gradient(135deg, #f5f5f5, #e0e0e0); border-radius: 12px;">
+                <h3 style="color: #1a237e; margin-bottom: 20px;">📈 发展愿景</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.5rem; color: #ff9800; margin-bottom: 10px;">🎯</div>
+                        <h4 style="margin: 0 0 10px 0; color: #1a237e;">短期目标</h4>
+                        <p style="margin: 0; color: #555;">成为珠三角地区铁氟龙喷涂技术的领军企业</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.5rem; color: #2196f3; margin-bottom: 10px;">🚀</div>
+                        <h4 style="margin: 0 0 10px 0; color: #1a237e;">中期规划</h4>
+                        <p style="margin: 0; color: #555;">打造全国知名的表面处理技术品牌</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.5rem; color: #4caf50; margin-bottom: 10px;">🌍</div>
+                        <h4 style="margin: 0 0 10px 0; color: #1a237e;">长期愿景</h4>
+                        <p style="margin: 0; color: #555;">成为国际一流的智能表面处理解决方案提供商</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="history">
+            <h2>发展历程</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">1997年</div>
+                        <p><strong>科宝金属制品有限公司</strong>成立，专业从事五金制品及铁氟龙喷涂业务，地址位于佛山市顺德区乐从镇良村工业区。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010年</div>
+                        <p>创立<strong>佛山市创利铁氟龙喷涂设备有限公司</strong>，拓展设备制造业务。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2017年</div>
+                        <p>创立<strong>中山科宝铁氟龙金属制品有限公司</strong>，扩大生产规模。</p>
+                        <p>成功中标中国中车高铁动车零配件表面防腐喷涂项目。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020年</div>
+                        <p>创立<strong>德国米宝龙科技集团控股(中国)有限公司</strong>，引入国际先进技术。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2021年</div>
+                        <p>创立<strong>米宝铁氟龙智能科技(佛山)有限公司</strong>，推动智能化转型。</p>
+                        <p>原科宝金属制品有限公司因村级工业区升级改造拆迁终止经营。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2026年</div>
+                        <p>创建<strong>聚力铁氟龙智能科技（佛山）有限公司</strong>，整合资源，开启新发展篇章。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products">
+            <h2>运用领域</h2>
+            <p style="text-align: center; margin-bottom: 40px; font-size: 1.1rem; color: #555; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.8;">
+                凭借二十余年的技术积累和行业经验，我们的铁氟龙涂层技术已成功应用于众多行业领域，为超过500家客户提供专业的表面处理解决方案，帮助客户提升产品性能、延长使用寿命、降低维护成本。
+            </p>
+            
+            <div class="products-grid">
+                <div class="application-card">
+                    <div class="application-image">🍳</div>
+                    <div class="product-info">
+                        <h3>厨具与小家电</h3>
+                        <p><strong>应用产品：</strong>不粘锅、电饭煲、烤箱、烤盘、面包机、料理机等</p>
+                        <p><strong>技术特点：</strong>食品级安全认证，优异的不粘性，耐高温达260°C</p>
+                        <p><strong>客户案例：</strong>美的、苏泊尔、九阳等知名品牌供应商</p>
+                    </div>
+                </div>
+                <div class="application-card">
+                    <div class="application-image">🏭</div>
+                    <div class="product-info">
+                        <h3>工业制造</h3>
+                        <p><strong>应用产品：</strong>机械零件、注塑模具、输送设备、生产线滚筒</p>
+                        <p><strong>技术特点：</strong>超耐磨涂层，降低摩擦系数，延长设备寿命3-5倍</p>
+                        <p><strong>客户案例：</strong>富士康、海尔、格力等制造企业</p>
+                    </div>
+                </div>
+                <div class="application-card">
+                    <div class="application-image">🚄</div>
+                    <div class="product-info">
+                        <h3>交通运输</h3>
+                        <p><strong>应用产品：</strong>高铁零部件、汽车发动机部件、船舶设备</p>
+                        <p><strong>技术特点：</strong>重防腐涂层，耐盐雾测试超过1000小时</p>
+                        <p><strong>客户案例：</strong>中国中车、比亚迪、中集集团等</p>
+                    </div>
+                </div>
+                <div class="application-card">
+                    <div class="application-image">🏗️</div>
+                    <div class="product-info">
+                        <h3>建筑与工程</h3>
+                        <p><strong>应用产品：</strong>钢结构、混凝土模具、工程机械、建筑模板</p>
+                        <p><strong>技术特点：</strong>防粘脱模，耐候性强，施工效率提升40%</p>
+                        <p><strong>客户案例：</strong>中建集团、上海建工、三一重工</p>
+                    </div>
+                </div>
+                <div class="application-card">
+                    <div class="application-image">🥫</div>
+                    <div class="product-info">
+                        <h3>食品加工</h3>
+                        <p><strong>应用产品：</strong>食品模具、烘焙工具、包装机械、输送带</p>
+                        <p><strong>技术特点：</strong>FDA食品级认证，易清洁，防细菌滋生</p>
+                        <p><strong>客户案例：</strong>达利园、徐福记、海天味业</p>
+                    </div>
+                </div>
+                <div class="application-card">
+                    <div class="application-image">🔬</div>
+                    <div class="product-info">
+                        <h3>特种工业</h3>
+                        <p><strong>应用产品：</strong>化工设备、电子元件、医疗器械、航空航天部件</p>
+                        <p><strong>技术特点：</strong>定制化解决方案，满足特殊工况要求</p>
+                        <p><strong>客户案例：</strong>中石化、华为、迈瑞医疗</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="achievement" style="margin-top: 50px;">
+                <h3>🔬 核心技术优势</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 25px;">
+                    <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                        <h4 style="color: #1a237e; margin: 0 0 15px 0; display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #ff9800;">🔥</span> 耐温性能
+                        </h4>
+                        <ul style="margin: 0; padding-left: 20px; color: #555;">
+                            <li>工作温度范围：-200°C ~ +260°C</li>
+                            <li>短期耐温可达300°C</li>
+                            <li>低温环境下保持柔韧性</li>
+                            <li>热稳定性优异，不分解</li>
+                        </ul>
+                    </div>
+                    <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                        <h4 style="color: #1a237e; margin: 0 0 15px 0; display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #2196f3;">🧪</span> 化学性能
+                        </h4>
+                        <ul style="margin: 0; padding-left: 20px; color: #555;">
+                            <li>耐强酸、强碱、有机溶剂</li>
+                            <li>抗紫外线老化</li>
+                            <li>不吸水，防潮性能好</li>
+                            <li>化学稳定性行业领先</li>
+                        </ul>
+                    </div>
+                    <div style="background: white; padding: 25px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.08);">
+                        <h4 style="color: #1a237e; margin: 0 0 15px 0; display: flex; align-items: center; gap: 10px;">
+                            <span style="color: #4caf50;">⚡</span> 物理性能
+                        </h4>
+                        <ul style="margin: 0; padding-left: 20px; color: #555;">
+                            <li>摩擦系数低至0.04-0.1</li>
+                            <li>表面能低，不粘性好</li>
+                            <li>电绝缘性能优异</li>
+                            <li>耐磨性比普通涂层高5倍</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 50px; padding: 35px; background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border-radius: 12px;">
+                <h3 style="color: #1a237e; margin-bottom: 25px; text-align: center;">📊 应用效果对比</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.2rem; font-weight: bold; color: #4caf50; margin-bottom: 10px;">80%</div>
+                        <div style="font-weight: bold; color: #1a237e; margin-bottom: 8px;">脱模效率提升</div>
+                        <div style="color: #555; font-size: 0.9rem;">模具使用寿命延长</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.2rem; font-weight: bold; color: #2196f3; margin-bottom: 10px;">60%</div>
+                        <div style="font-weight: bold; color: #1a237e; margin-bottom: 8px;">维护成本降低</div>
+                        <div style="color: #555; font-size: 0.9rem;">设备停机时间减少</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.2rem; font-weight: bold; color: #ff9800; margin-bottom: 10px;">95%</div>
+                        <div style="font-weight: bold; color: #1a237e; margin-bottom: 8px;">客户满意度</div>
+                        <div style="color: #555; font-size: 0.9rem;">重复合作率高</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-size: 2.2rem; font-weight: bold; color: #9c27b0; margin-bottom: 10px;">1000+</div>
+                        <div style="font-weight: bold; color: #1a237e; margin-bottom: 8px;">成功案例</div>
+                        <div style="color: #555; font-size: 0.9rem;">覆盖各行业领域</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>服务范围</h2>
+            <p style="text-align: center; margin-bottom: 40px; font-size: 1.1rem; color: #555; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.8;">
+                我们提供从技术咨询、方案设计、生产加工到售后支持的全流程服务，为客户创造最大价值。无论您是需要标准涂层处理还是特殊定制需求，我们都能提供专业的解决方案。
+            </p>
+            
+            <div class="company-info">
+                <div class="info-card">
+                    <h3>🛠️ 标准涂层服务</h3>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>铁氟龙不粘涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">适用于厨具、小家电等</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>工业防腐涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">机械零件、设备防护</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>食品级安全涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">FDA认证，卫生安全</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>耐磨防粘涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">模具、输送设备等</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <h3>🔬 特种涂层技术</h3>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #2196f3; margin-right: 10px; font-size: 1.2rem;">⚡</span>
+                            <div>
+                                <strong>超耐磨涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">热喷陶瓷、炭化钨技术</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #2196f3; margin-right: 10px; font-size: 1.2rem;">🔥</span>
+                            <div>
+                                <strong>耐高温涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">工作温度可达300°C</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #2196f3; margin-right: 10px; font-size: 1.2rem;">💧</span>
+                            <div>
+                                <strong>防水防污涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">疏水、易清洁特性</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #2196f3; margin-right: 10px; font-size: 1.2rem;">🔌</span>
+                            <div>
+                                <strong>电绝缘涂层</strong>
+                                <div style="font-size: 0.9rem; color: #666;">电子元件保护</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <h3>🚀 增值服务</h3>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">🎯</span>
+                            <div>
+                                <strong>技术咨询服务</strong>
+                                <div style="font-size: 0.9rem; color: #666;">表面处理方案设计</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">🔧</span>
+                            <div>
+                                <strong>来料加工服务</strong>
+                                <div style="font-size: 0.9rem; color: #666;">客户提供工件，我们负责涂层</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">📦</span>
+                            <div>
+                                <strong>成品代工服务</strong>
+                                <div style="font-size: 0.9rem; color: #666;">从原材料到成品的全流程</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">🛡️</span>
+                            <div>
+                                <strong>售后技术支持</strong>
+                                <div style="font-size: 0.9rem; color: #666;">终身技术指导</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="achievement">
+                <h3>领导团队</h3>
+                
+                <div style="display: flex; align-items: flex-start; gap: 30px; margin: 25px 0; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <div style="text-align: center; margin-bottom: 20px;">
+                            <img src="file:///C:/Users/85073/Desktop/weiyayan.jpg.jpg" 
+                                 alt="董事长魏亚炎" 
+                                 style="width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 5px solid #ff9800; box-shadow: 0 8px 25px rgba(0,0,0,0.2); margin-bottom: 15px;"
+                                 onerror="this.onerror=null; this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjE4MCIgdmlld0JveD0iMCAwIDE4MCAxODAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iOTAiIGN5PSI5MCIgcj0iODUiIGZpbGw9IiMxYTIzN2UiLz48cGF0aCBkPSJNODggNTBjMjIuMDkxIDAgNDAgMTcuOTA5IDQwIDQwcy0xNy45MDkgNDAtNDAgNDAtNDAtMTcuOTA5LTQwLTQwIDE3LjkwOS00MCA0MC00MHoiIGZpbGw9IiNmZmNjODAiLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjkwIiByPSIzMCIgZmlsbD0iI2ZmOTgwMCIvPjxwYXRoIGQ9Ik02NSA2MGgxMHYxMEg2NXptNDAgMGgxMHYxMGgtMTB6TTY1IDEwMGgxMHYxMEg2NXptNDAgMGgxMHYxMGgtMTB6IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+'">
+                            <div style="font-size: 1.4rem; font-weight: bold; color: #1a237e; margin: 10px 0 5px 0;">魏亚炎</div>
+                            <div style="color: #ff9800; font-weight: bold; margin-bottom: 10px;">董事长 / 创始人</div>
+                            <div style="color: #555; font-size: 0.95rem;">
+                                <span style="display: inline-flex; align-items: center; gap: 5px; margin-right: 15px;">
+                                    📞 13825590082
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="flex: 2; min-width: 300px;">
+                        <h4 style="color: #1a237e; margin-bottom: 15px;">企业理念</h4>
+                        <p style="line-height: 1.8; margin-bottom: 15px;">在公司领导及全体员工的共同努力下，经历二十多年的风雨历程，公司已经拥有了丰富的企业经营理念，走出了一条拥有我们自己特色、表面处理品牌的成功之路。</p>
+                        
+                        <div style="background: #f5f5f5; padding: 20px; border-radius: 8px; border-left: 4px solid #ff9800; margin: 20px 0;">
+                            <h5 style="color: #1a237e; margin: 0 0 10px 0;">领导寄语</h5>
+                            <p style="font-style: italic; color: #555; margin: 0;">
+                                "我们始终坚持'以客户满意为导向，以精湛技术为根本'的经营理念，带领每一位勤奋向上的员工，不断学习、拼搏、进取、改革、创新！细心专业服务于广大客户，向创涂装品牌、做一流企业接轨。"
+                            </p>
+                            <div style="text-align: right; margin-top: 10px; color: #777; font-size: 0.9rem;">
+                                —— 魏亚炎 董事长
+                            </div>
+                        </div>
+                        
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-top: 20px;">
+                            <div style="background: #e8f5e9; padding: 15px; border-radius: 8px; text-align: center;">
+                                <div style="font-size: 1.8rem; color: #4caf50;">🏭</div>
+                                <div style="font-weight: bold; color: #1a237e; margin: 8px 0 5px 0;">20+年</div>
+                                <div style="font-size: 0.9rem; color: #555;">行业经验</div>
+                            </div>
+                            <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; text-align: center;">
+                                <div style="font-size: 1.8rem; color: #2196f3;">👥</div>
+                                <div style="font-weight: bold; color: #1a237e; margin: 8px 0 5px 0;">专业团队</div>
+                                <div style="font-size: 0.9rem; color: #555;">技术骨干</div>
+                            </div>
+                            <div style="background: #fff3e0; padding: 15px; border-radius: 8px; text-align: center;">
+                                <div style="font-size: 1.8rem; color: #ff9800;">🚄</div>
+                                <div style="font-weight: bold; color: #1a237e; margin: 8px 0 5px 0;">中国中车</div>
+                                <div style="font-size: 0.9rem; color: #555;">合作伙伴</div>
+                            </div>
+                            <div style="background: #fce4ec; padding: 15px; border-radius: 8px; text-align: center;">
+                                <div style="font-size: 1.8rem; color: #e91e63;">💎</div>
+                                <div style="font-weight: bold; color: #1a237e; margin: 8px 0 5px 0;">品质保证</div>
+                                <div style="font-size: 0.9rem; color: #555;">客户认可</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>联系我们</h2>
+            <p style="text-align: center; margin-bottom: 40px; font-size: 1.1rem; color: #555; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.8;">
+                欢迎随时与我们联系，无论是技术咨询、业务合作还是售后服务，我们都将为您提供专业、及时、周到的服务。选择聚力铁氟龙，选择专业与信赖。
+            </p>
+            
+            <div class="company-info" style="margin-bottom: 50px;">
+                <div class="info-card">
+                    <h3>📞 联系信息</h3>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                            <span style="font-size: 1.5rem; margin-right: 15px; color: #ff9800;">📞</span>
+                            <div>
+                                <div style="font-weight: bold; color: #1a237e;">业务咨询电话</div>
+                                <div style="font-size: 1.2rem; color: #555;">13825590082</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                            <span style="font-size: 1.5rem; margin-right: 15px; color: #2196f3;">📧</span>
+                            <div>
+                                <div style="font-weight: bold; color: #1a237e;">电子邮箱</div>
+                                <div style="color: #555;">562572289@qq.com</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                            <span style="font-size: 1.5rem; margin-right: 15px; color: #4caf50;">🏢</span>
+                            <div>
+                                <div style="font-weight: bold; color: #1a237e;">公司地址</div>
+                                <div style="color: #555;">广东省佛山市顺德区勒流江义大道东五路10号</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center;">
+                            <span style="font-size: 1.5rem; margin-right: 15px; color: #9c27b0;">🕒</span>
+                            <div>
+                                <div style="font-weight: bold; color: #1a237e;">工作时间</div>
+                                <div style="color: #555;">周一至周五 8:30-17:30</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3>🚚 物流与交货</h3>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>交货周期</strong>
+                                <div style="font-size: 0.9rem; color: #666;">标准产品3-5个工作日</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>运输方式</strong>
+                                <div style="font-size: 0.9rem; color: #666;">陆运、快递、物流专线</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>服务区域</strong>
+                                <div style="font-size: 0.9rem; color: #666;">全国范围，珠三角优先</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start;">
+                            <span style="color: #4caf50; margin-right: 10px; font-size: 1.2rem;">✓</span>
+                            <div>
+                                <strong>定制服务</strong>
+                                <div style="font-size: 0.9rem; color: #666;">根据需求协商交货时间</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3>💼 合作方式</h3>
+                    <div style="margin-top: 15px;">
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">🤝</span>
+                            <div>
+                                <strong>来料加工</strong>
+                                <div style="font-size: 0.9rem; color: #666;">客户提供工件，我们负责涂层</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">🏭</span>
+                            <div>
+                                <strong>成品供应</strong>
+                                <div style="font-size: 0.9rem; color: #666;">提供已完成涂层的产品</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start; margin-bottom: 15px;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">🔧</span>
+                            <div>
+                                <strong>技术合作</strong>
+                                <div style="font-size: 0.9rem; color: #666;">共同开发新产品新技术</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: flex-start;">
+                            <span style="color: #ff9800; margin-right: 10px; font-size: 1.2rem;">📋</span>
+                            <div>
+                                <strong>长期战略合作</strong>
+                                <div style="font-size: 0.9rem; color: #666;">建立稳定的供应链关系</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin: 40px 0;">
+                <h3>📝 访客信息登记</h3>
+                <p style="margin-bottom: 30px; color: #555;">请填写以下信息，我们将安排专业顾问与您联系，为您提供定制化的解决方案。</p>
+            </div>
+            
+            <div class="visitor-form">
+                <form id="visitorForm">
+                    <div class="form-group">
+                        <label for="name">姓名 *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="company">公司名称</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">联系电话 *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">电子邮箱</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product">感兴趣的产品/服务</label>
+                        <select id="product" name="product">
+                            <option value="">请选择</option>
+                            <option value="不粘涂层">铁氟龙不粘涂层</option>
+                            <option value="防腐涂层">防腐涂层</option>
+                            <option value="食品模具涂层">食品模具涂层</option>
+                            <option value="隔热涂料">隔热涂料</option>
+                            <option value="超耐磨涂层">超耐磨涂层</option>
+                            <option value="其他">其他定制需求</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">留言内容</label>
+                        <textarea id="message" name="message" placeholder="请简要描述您的需求..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="visitDate">预计到访时间</label>
+                        <input type="date" id="visitDate" name="visitDate">
+                    </div>
+                    
+                    <button type="submit" class="btn">提交信息</button>
+                </form>
+                
+                <div id="formMessage" style="margin-top: 20px; display: none;"></div>
+            </div>
+            
+            <div style="margin-top: 30px; padding: 20px; background: #e8f5e9; border-radius: 8px;">
+                <h3>访客记录统计</h3>
+                <p>今日访客：<span id="todayVisitors">0</span> 人 | 总访客：<span id="totalVisitors">0</span> 人</p>
+                <p>最近访客：<span id="recentVisitors">暂无</span></p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <h3>聚力铁氟龙智能科技（佛山）有限公司</h3>
+            <p>地址：广东省佛山市顺德区勒流江义大道东五路10号</p>
+            <p>电话：13825590082 | 董事长：魏亚炎</p>
+            
+            <div class="social-links">
+                <a href="tel:13825590082" title="拨打电话">📞</a>
+                <a href="mailto:562572289@qq.com" title="发送邮件">📧</a>
+                <a href="company_location.html" target="_blank" title="查看详细地图和导航" class="location-link">
+                    <span class="location-icon">📍</span>
+                    <span class="location-text">查看地图</span>
+                </a>
+            </div>
+            
+            <div class="address-info" style="margin: 15px 0; padding: 15px; background: rgba(255,255,255,0.1); border-radius: 8px;">
+                <h4 style="margin: 0 0 10px 0; color: #ff9800;">📍 公司地址</h4>
+                <p style="margin: 5px 0; font-size: 1.1rem;">
+                    <strong>广东省佛山市顺德区勒流江义大道东五路10号</strong>
+                </p>
+                <p style="margin: 5px 0; opacity: 0.9;">
+                    <a href="https://uri.amap.com/marker?position=113.083,22.928&name=聚力铁氟龙智能科技" 
+                       target="_blank" 
+                       style="color: #4fc3f7; text-decoration: none; border-bottom: 1px dashed #4fc3f7;">
+                        🗺️ 高德地图导航
+                    </a>
+                    &nbsp;|&nbsp;
+                    <a href="https://map.baidu.com/search/广东省佛山市顺德区勒流江义大道东五路10号/?querytype=s&wd=广东省佛山市顺德区勒流江义大道东五路10号&c=257&provider=pc-aladin&pn=0&device_ratio=2&da_src=shareurl" 
+                       target="_blank" 
+                       style="color: #4fc3f7; text-decoration: none; border-bottom: 1px dashed #4fc3f7;">
+                        🗺️ 百度地图导航
+                    </a>
+                </p>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2026 聚力铁氟龙智能科技（佛山）有限公司 版权所有</p>
+                <p>传承自1997年科宝金属制品有限公司，二十余年专业铁氟龙喷涂经验</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 访客记录功能
+        class VisitorTracker {
+            constructor() {
+                this.storageKey = 'juli_teflon_visitors';
+                this.todayKey = 'juli_teflon_today';
+                this.init();
+            }
+            
+            init() {
+                // 检查是否是今天第一次访问
+                const today = new Date().toDateString();
+                const lastVisit = localStorage.getItem(this.todayKey);
+                
+                if (lastVisit !== today) {
+                    // 新的一天，重置今日计数
+                    localStorage.setItem(this.todayKey, today);
+                    this.saveTodayCount(0);
+                }
+                
+                this.updateDisplay();
+            }
+            
+            saveVisitor(visitorData) {
+                // 获取现有访客记录
+                let visitors = JSON.parse(localStorage.getItem(this.storageKey) || '[]');
+                
+                // 添加时间戳
+                visitorData.timestamp = new Date().toISOString();
+                visitorData.date = new Date().toLocaleDateString('zh-CN');
+                visitorData.time = new Date().toLocaleTimeString('zh-CN');
+                
+                // 添加到记录
+                visitors.unshift(visitorData);
+                
+                // 只保留最近100条记录
+                if (visitors.length > 100) {
+                    visitors = visitors.slice(0, 100);
+                }
+                
+                // 保存到本地存储
+                localStorage.setItem(this.storageKey, JSON.stringify(visitors));
+                
+                // 更新今日计数
+                const todayCount = this.getTodayCount() + 1;
+                this.saveTodayCount(todayCount);
+                
+                // 更新显示
+                this.updateDisplay();
+                
+                return visitorData;
+            }
+            
+            getTodayCount() {
+                return parseInt(localStorage.getItem('juli_teflon_today_count') || '0');
+            }
+            
+            saveTodayCount(count) {
+                localStorage.setItem('juli_teflon_today_count', count.toString());
+            }
+            
+            getTotalCount() {
+                const visitors = JSON.parse(localStorage.getItem(this.storageKey) || '[]');
+                return visitors.length;
+            }
+            
+            getRecentVisitors(limit = 5) {
+                const visitors = JSON.parse(localStorage.getItem(this.storageKey) || '[]');
+                return visitors.slice(0, limit);
+            }
+            
+            updateDisplay() {
+                // 更新统计数字
+                document.getElementById('todayVisitors').textContent = this.getTodayCount();
+                document.getElementById('totalVisitors').textContent = this.getTotalCount();
+                
+                // 更新最近访客
+                const recent = this.getRecentVisitors(3);
+                if (recent.length > 0) {
+                    const names = recent.map(v => v.name || '匿名').join('、');
+                    document.getElementById('recentVisitors').textContent = names;
+                }
+            }
+        }
+        
+        // 初始化访客追踪器
+        const tracker = new VisitorTracker();
+        
+        // 表单提交处理
+        document.getElementById('visitorForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 收集表单数据
+            const formData = {
+                name: document.getElementById('name').value,
+                company: document.getElementById('company').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                product: document.getElementById('product').value,
+                message: document.getElementById('message').value,
+                visitDate: document.getElementById('visitDate').value
+            };
+            
+            // 保存访客信息
+            const savedVisitor = tracker.saveVisitor(formData);
+            
+            // 显示成功消息
+            const messageDiv = document.getElementById('formMessage');
+            messageDiv.innerHTML = `
+                <div style="background: #d4edda; color: #155724; padding: 15px; border-radius: 5px; border: 1px solid #c3e6cb;">
+                    <strong>✓ 提交成功！</strong><br>
+                    感谢 ${savedVisitor.name} 先生/女士的来访记录。<br>
+                    我们将在24小时内与您联系。<br>
+                    提交时间：${savedVisitor.date} ${savedVisitor.time}
+                </div>
+            `;
+            messageDiv.style.display = 'block';
+            
+            // 重置表单
+            this.reset();
+            
+            // 滚动到消息位置
+            messageDiv.scrollIntoView({ behavior: 'smooth' });
+            
+            // 5秒后淡出消息
+            setTimeout(() => {
+                messageDiv.style.opacity = '0';
+                messageDiv.style.transition = 'opacity 1s';
+                setTimeout(() => {
+                    messageDiv.style.display = 'none';
+                    messageDiv.style.opacity = '1';
+                }, 1000);
+            }, 5000);
+        });
+        
+        // 导航平滑滚动
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // 页面加载时自动记录一次访问（匿名）
+        window.addEventListener('load', function() {
+            // 检查是否已经记录过本次访问
+            const sessionKey = 'juli_teflon_session_' + new Date().toDateString();
+            if (!sessionStorage.getItem(sessionKey)) {
+                tracker.saveVisitor({
+                    name: '网站访客',
+                    action: '页面访问'
+                });
+                sessionStorage.setItem(sessionKey, 'true');
+            }
+        });
+        
+        // 应用领域卡片点击效果
+        document.querySelectorAll('.application-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const applicationName = this.querySelector('h3').textContent;
+                alert(`您查看了：${applicationName}领域\n如需了解该领域的详细解决方案，请通过访客登记表联系我们。`);
+            });
+        });
+        
+        // 当前年份更新
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearSpan = document.querySelector('.copyright p');
+            if (yearSpan) {
+                yearSpan.innerHTML = yearSpan.innerHTML.replace('2026', new Date().getFullYear());
+            }
+            
+            // 加载保存的主题
+            const savedTheme = localStorage.getItem('juli_teflon_theme') || 'default';
+            if (savedTheme !== 'default') {
+                applyTheme(savedTheme);
+            }
+        });
+        
+        // 主题切换功能
+        const themeSelector = document.getElementById('themeSelector');
+        const themeToggle = document.getElementById('themeToggle');
+        const closeTheme = document.getElementById('closeTheme');
+        
+        themeToggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            themeSelector.style.display = themeSelector.style.display === 'none' ? 'block' : 'none';
+        });
+        
+        closeTheme.addEventListener('click', function() {
+            themeSelector.style.display = 'none';
+        });
+        
+        // 点击主题按钮
+        document.querySelectorAll('.theme-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const theme = this.getAttribute('data-theme');
+                applyTheme(theme);
+                localStorage.setItem('juli_teflon_theme', theme);
+                themeSelector.style.display = 'none';
+                
+                // 显示提示
+                showNotification(`已切换到${this.textContent.trim()}主题`);
+            });
+        });
+        
+        // 应用主题函数
+        function applyTheme(theme) {
+            const body = document.body;
+            const header = document.querySelector('header');
+            const sections = document.querySelectorAll('section');
+            const infoCards = document.querySelectorAll('.info-card');
+            const applicationCards = document.querySelectorAll('.application-card');
+            
+            // 移除所有主题类
+            body.className = '';
+            header.className = '';
+            
+            // 根据主题设置样式
+            switch(theme) {
+                case 'industrial':
+                    body.style.backgroundImage = "url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')";
+                    body.style.backgroundColor = 'rgba(44, 62, 80, 0.9)';
+                    break;
+                    
+                case 'tech':
+                    body.style.backgroundImage = "url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')";
+                    body.style.backgroundColor = 'rgba(13, 71, 161, 0.9)';
+                    break;
+                    
+                case 'elegant':
+                    body.style.backgroundImage = "url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')";
+                    body.style.backgroundColor = 'rgba(106, 27, 154, 0.9)';
+                    break;
+                    
+                case 'nature':
+                    body.style.backgroundImage = "url('https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')";
+                    body.style.backgroundColor = 'rgba(27, 94, 32, 0.9)';
+                    break;
+                    
+                case 'warm':
+                    body.style.backgroundImage = "url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')";
+                    body.style.backgroundColor = 'rgba(230, 81, 0, 0.9)';
+                    break;
+                    
+                case 'clean':
+                    body.style.backgroundImage = 'none';
+                    body.style.backgroundColor = '#ffffff';
+                    sections.forEach(section => {
+                        section.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
+                    });
+                    break;
+                    
+                default:
+                    body.style.backgroundImage = "url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')";
+                    body.style.backgroundColor = 'rgba(245, 245, 245, 0.9)';
+            }
+        }
+        
+        // 显示通知函数
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #4CAF50;
+                color: white;
+                padding: 15px 20px;
+                border-radius: 5px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                z-index: 10000;
+                animation: slideIn 0.3s ease-out;
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease-in';
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+            
+            // 添加动画样式
+            if (!document.querySelector('#notification-styles')) {
+                const style = document.createElement('style');
+                style.id = 'notification-styles';
+                style.textContent = `
+                    @keyframes slideIn {
+                        from { transform: translateX(100%); opacity: 0; }
+                        to { transform: translateX(0); opacity: 1; }
+                    }
+                    @keyframes slideOut {
+                        from { transform: translateX(0); opacity: 1; }
+                        to { transform: translateX(100%); opacity: 0; }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+        }
+    </script>
+</body>
+</html>
